@@ -33,6 +33,15 @@ npm install
 
 You should now download the sample content from [here](https://drive.google.com/file/d/1OR9W0G4VnPzqUq8RU6LG1jeNu-9qJwBl/view?usp=sharing).  Once you download the package, unzip and move the contents into the `src/assets/content/` directory.
 
+Now you need to set up the configuration files.  First, let's make the required files:
+
+```
+cp src/environments/environment.example.ts src/environments/environment.prod.ts
+cp src/environments/environment.example.ts src/environments/environment.ts
+```
+
+Open each file, and make any necessary changes.
+
 Now you should be able to start the app locally.  Simply run the following command:
 
 ```
