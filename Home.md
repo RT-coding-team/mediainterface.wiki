@@ -48,6 +48,20 @@ Now you should be able to start the app locally.  Simply run the following comma
 ionic serve
 ```
 
-Happy Coding :-)
+### Content Structure
+
+The content for the interface uses a specific structure.  Here is how the content should be stored:
+
+```
+|-- content
+    |-- languages.json (array all the supported languages)
+    |-- en (two letter code for the specific language)
+        |
+        |-- interface.json (all of the interface tanslations)
+        |-- main.json (the main file that contains series details)
+        |-- {series-slug}.json (each series has a JSON file using it's slug as the name. It stores episode details)
+```
+
+Happy Coding :nerd_face:
 
 
