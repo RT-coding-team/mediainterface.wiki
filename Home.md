@@ -31,7 +31,7 @@ Now let us install the required libraries for the project.  In the `mediainterfa
 npm install
 ```
 
-You should now download the sample content from [here](https://drive.google.com/file/d/1OR9W0G4VnPzqUq8RU6LG1jeNu-9qJwBl/view?usp=sharing).  Once you download the package, unzip and move the contents into the `src/assets/content/` directory.
+You should now download the sample content from [here](https://drive.google.com/file/d/1HaE2sC1GkEZ1eP-JdslUevU6molmpzFn/view?usp=sharing).  Once you download the package, unzip and move the contents into the `src/assets/content/` directory.
 
 Now you need to set up the configuration files.  First, let's make the required files:
 
